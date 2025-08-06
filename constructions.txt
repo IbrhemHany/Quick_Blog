@@ -1,0 +1,9 @@
+App
+ _Navbar
+ -hero
+ -search area
+ -links Menu
+ -blogs
+ -subscribeHero
+ -search area
+  -footer
